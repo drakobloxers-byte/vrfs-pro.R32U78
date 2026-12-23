@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>VRFS Pro by DLX VRFS</title>
+<meta name="claude:search" content="A training guide for the VR football game VRFS. Visitors pick shots on a ball diagram, read dribbling moves, and tick off a fixed daily practice routine. It has a larger-button mode for headset browsers.">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700&family=Barlow:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0);--bg:#0c1f4a;--panel:#14306b;--line:#ffffff40;--ink:#fff;--soft:#c5d3f5;--hi:#ffd23f}
+*{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 18px/1.55 Barlow,system-ui,sans-serif}
+body.vr{font-size:24px}
+main,header,footer{max-width:62em;margin:auto;padding:1.2em}
+h1,h2,h3{font-family:'Barlow Condensed',Impact,sans-serif;line-height:1.05;margin:0 0 .4em}
+h1{font-size:clamp(3.5rem,14vw,8rem);margin:0}
+h2{font-size:2.3em;border-top:3px solid var(--line);padding-top:.6em;margin-top:1.4em}
+h3{font-size:1.5em}
+p{max-width:42em}
+nav,.tabs{display:flex;flex-wrap:wrap;gap:.5em;margin:1em 0}
+button,nav a{font:600 1em Barlow,sans-serif;color:var(--ink);background:none;border:2px solid var(--line);border-radius:2em;padding:.55em 1.1em;cursor:pointer;text-decoration:none}
+button[aria-pressed=true]{background:var(--hi);border-color:var(--hi);color:#0c1f4a}
+:focus-visible{outline:3px solid var(--hi);outline-offset:2px}
+.shot{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17em),1fr));gap:1.5em;background:var(--panel);border-radius:16px;padding:1.2em}
+svg{width:100%;max-width:17em;margin:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17em),1fr));gap:0 2em}
+.grid div{border-top:1px solid var(--line);padding-top:.8em}
+.drill{border-bottom:1px solid var(--line);padding:.9em 0}
+.drill label{display:flex;gap:.7em;font-weight:600}
+input[type=checkbox]{width:1.5em;height:1.5em;accent-color:var(--hi);flex:none}
+input[type=text]{font:inherit;width:100%;max-width:22em;margin-top:.4em;padding:.4em .7em;border-radius:8px;border:2px solid var(--line);background:var(--panel);color:var(--ink)}
+.slots{display:grid;grid-template-columns:repeat(auto-fit,minmax(12em,1fr));gap:1em}
+.slots div{border:2px dashed var(--line);border-radius:12px;padding:1.5em;text-align:center;color:var(--soft)}
+footer{color:var(--soft);border-top:3px solid var(--line)}
+
+:root{color-scheme:dark;--bg:#03060d;--panel:#0d1526;--line:#5ee7ff33;--ink:#f2f7ff;--soft:#a9b8d4;--hi:#c8ff3d}
+body{background:radial-gradient(ellipse 60% 45% at 0 0,#1c4f8a66,transparent),radial-gradient(ellipse 60% 45% at 100% 0,#1c4f8a66,transparent),var(--bg);min-height:100vh}
+h1{text-shadow:0 0 40px #5ee7ff88;font-style:italic}
+h2{border:0;margin-top:.4em;font-size:3em}
+.card{background:var(--panel);border:1px solid var(--line)!important;border-radius:14px;padding:1em!important;margin-bottom:1em}
+.card h3{color:var(--hi)}
+.page{display:none}.page.on{display:block}
+button[aria-pressed=true],nav a[aria-current],a.big{background:var(--hi);border-color:var(--hi);color:#03060d}
+a.big{display:inline-block;padding:.7em 1.4em;border-radius:2em;font-weight:600;text-decoration:none;margin:.3em 0}
+
+#gate{position:fixed;inset:0;background:var(--bg);z-index:20;display:grid;place-items:center;padding:1em}
+[hidden]{display:none!important}
+#gate .card{width:min(100%,26em)}
+textarea,input[type=url]{font:inherit;width:100%;max-width:26em;padding:.5em;border-radius:8px;border:2px solid var(--line);background:var(--panel);color:var(--ink)}
+#feed{height:75vh;overflow-y:auto;scroll-snap-type:y mandatory;max-width:26em;margin:1em auto}
+.short{height:100%;scroll-snap-align:start;display:flex;flex-direction:column;background:#000;border-radius:14px;padding:.6em;margin-bottom:.6em}
+.short video{flex:1;min-height:0;width:100%;object-fit:contain}
+.short p{margin:.3em 0}
+</style></head><body><header><h1>VRFS Pro</h1><p><strong>by DLX VRFS.</strong> Sharper shots, calmer touches, smarter matches.</p><nav><a href="#home">Home</a><a href="#shoot">Shooting</a><a href="#dribble">Dribbling</a><a href="#pass">Passing</a><a href="#defend">Defending</a><a href="#keeper">Goalkeeping</a><a href="#daily">Practice</a><a href="#tactics">Match IQ</a><a href="#quiz">Quiz</a><a href="#game">Free kick game</a><a href="#music">Music</a><a href="#sponsors">Sponsors</a><button id="vr" aria-pressed="false">Bigger text for VR</button></nav></header><main><section id="p-home" class="page"><h2>Turn practice into goals</h2><p>Great players are built from small things done well: a clean first touch, a quick look over the shoulder, a shot placed instead of blasted. Learn each skill here, then drill it until you stop thinking about it.</p><a class="big" href="#daily">Start today’s practice</a> <a class="big" href="#game">Take a free kick</a><h2>Your first four weeks</h2><p>The daily drills never change. Each week you only change what you pay attention to.</p><div class="grid"><div class="card"><h3>Week 1: clean contact</h3><p>Strike the spot you meant to. Slow is fine.</p></div><div class="card"><h3>Week 2: both feet</h3><p>Give your weaker foot the first rep of every drill.</p></div><div class="card"><h3>Week 3: head up</h3><p>Look at your target or a teammate before each touch.</p></div><div class="card"><h3>Week 4: match speed</h3><p>Do the same drills faster, then slow down if accuracy drops.</p></div></div></section><section id="p-shoot" class="page"><h2>Shooting</h2>
+<p>Pick a shot. The yellow dot shows where to strike the ball, seen from behind, for a right-footed kick. These follow real football technique, so test each one in free play and adjust to how VRFS responds.</p>
+<div class="tabs" id="tabs"></div>
+<div class="shot">
+<svg viewBox="0 0 200 200" role="img" aria-label="Where to strike the ball"><circle cx="100" cy="100" r="92" fill="#fff"/><path d="M100 68l30 22-11 35H81L70 90z M100 68V9 M130 90l56-18 M119 125l35 49 M81 125l-35 49 M70 90L14 72" fill="none" stroke="#0c1f4a" stroke-width="3"/><circle id="dot" r="15" fill="#ffd23f" stroke="#0c1f4a" stroke-width="5"/></svg>
+<div aria-live="polite"><h3 id="name"></h3><p id="how"></p><p><strong>Use it when:</strong> <span id="when"></span></p><p><strong>Common mistake:</strong> <span id="bad"></span></p></div>
+</div>
+
+<h2>Finishing</h2><div class="grid"><div class="card"><h3>One on one</h3><p>Stay calm, watch the keeper move, then place it on the other side.</p></div><div class="card"><h3>Tight angle</h3><p>Go low across goal. A rebound can fall to a teammate.</p></div><div class="card"><h3>Long range</h3><p>Shoot when the keeper is off balance or their view is blocked.</p></div><div class="card"><h3>Free kicks</h3><p>Pick one spot and one technique before you step up.</p></div><div class="card"><h3>Penalties</h3><p>Decide early and don’t change your mind during the run-up.</p></div></div></section><section id="p-dribble" class="page"><h2>Dribbling and skills</h2><p>Beat defenders by changing speed or direction, not by doing the most tricks. Learn each move standing still, then walking, then at full pace.</p><div class="grid" id="moves"></div><h2>Combos to try</h2><div class="grid"><div class="card"><h3>Feint and burst</h3><p>Body feint one way, then push the ball the other way and go.</p></div><div class="card"><h3>Drag and croqueta</h3><p>Drag back to draw the tackle, then shift across to your other foot.</p></div><div class="card"><h3>Stop, step, go</h3><p>Stop dead, one step-over, then accelerate into space.</p></div></div></section><section id="p-pass" class="page"><h2>Passing and first touch</h2><div class="grid"><div class="card"><h3>Ground pass</h3><p>Side of the foot through the middle of the ball. Point your follow-through at your teammate.</p></div><div class="card"><h3>Through ball</h3><p>Pass into the space ahead of the runner, not to their feet.</p></div><div class="card"><h3>Lofted pass</h3><p>Strike under the ball to clear defenders.</p></div><div class="card"><h3>One-two</h3><p>Pass, run past your marker and take the return.</p></div><div class="card"><h3>Cushion touch</h3><p>Draw your foot back slightly as the ball arrives.</p></div><div class="card"><h3>Directional touch</h3><p>Take your first touch away from pressure, toward your next action.</p></div></div></section><section id="p-defend" class="page"><h2>Defending</h2><div class="grid"><div class="card"><h3>Jockey</h3><p>Back off slowly, side-on, and steer the attacker wide.</p></div><div class="card"><h3>Time the tackle</h3><p>Go when the ball leaves their foot, not when they move their body.</p></div><div class="card"><h3>Intercept</h3><p>Watch the passer and stand in the lane.</p></div><div class="card"><h3>Cover</h3><p>If your teammate presses, drop behind them.</p></div><div class="card"><h3>Clear it</h3><p>Under heavy pressure near goal, safe and wide beats clever.</p></div></div></section><section id="p-keeper" class="page"><h2>Goalkeeping</h2><div class="grid"><div class="card"><h3>Set position</h3><p>Hands ready, weight forward, still as the shot is struck.</p></div><div class="card"><h3>Cut the angle</h3><p>Step out along the line from the ball to the middle of your goal.</p></div><div class="card"><h3>Parry wide</h3><p>Push shots away from the centre, never back to the striker.</p></div><div class="card"><h3>One on one</h3><p>Close the space while their touch is loose, then hold your ground.</p></div><div class="card"><h3>Distribution</h3><p>Find the free player quickly, but never force a pass across your goal.</p></div><div class="card"><h3>Talk</h3><p>You see everything, so call who is unmarked.</p></div><div class="card"><h3>Room safety</h3><p>Check your boundary before diving moves. Don’t throw yourself on the floor.</p></div></div></section><section id="p-daily" class="page"><h2>Your daily practice</h2><p>Same drills, same order, every day, about 30 minutes. Type the map you use under each one.</p><div id="drills"></div><p id="count" aria-live="polite"></p><p id="streak"></p><button id="reset">Clear today’s ticks</button></section><section id="p-tactics" class="page"><h2>Match IQ</h2><div class="grid"><div class="card"><h3>Scan</h3><p>Check both shoulders before the ball reaches you.</p></div><div class="card"><h3>Spread out</h3><p>Width pulls defenders apart and opens the middle.</p></div><div class="card"><h3>Make triangles</h3><p>Give the player on the ball two easy options.</p></div><div class="card"><h3>Attacker</h3><p>Drift away from your marker, then run behind them.</p></div><div class="card"><h3>Midfielder</h3><p>Stay available and switch play when one side is crowded.</p></div><div class="card"><h3>Defender</h3><p>Stay goal-side and don’t both chase the ball.</p></div><div class="card"><h3>Short calls</h3><p>“Man on”, “time”, “back”, “switch”.</p></div><div class="card"><h3>After a mistake</h3><p>Reset, breathe and play the next ball simply.</p></div><div class="card"><h3>Review one clip</h3><p>Find one mistake per match and fix only that.</p></div></div></section><section id="p-quiz" class="page"><h2>Test yourself</h2><div class="card"><h3 id="q"></h3><div class="tabs" id="opts"></div><p id="res" aria-live="polite"></p><button id="next">Next question</button></div></section><section id="p-game" class="page"><h2>Free kick game</h2><p>Set the curve, then tap inside the goal where you want to shoot. Beat the keeper.</p><label>Curve <input type="range" id="bend" min="-100" max="100" value="0"></label><canvas id="pitch" width="600" height="400" style="width:100%;max-width:40em;display:block;border-radius:14px;touch-action:manipulation"></canvas><p id="gscore" aria-live="polite">Goals: 0 from 0 shots</p></section><section id="p-music" class="page"><h2>Music</h2><p>Find a video on YouTube, copy its link and paste it below. It keeps playing while you use the site.</p><a class="big" href="https://www.youtube.com/" target="_blank" rel="noopener">Open YouTube</a><div class="card"><h3>Play a YouTube video</h3><input type="url" id="link" aria-label="YouTube link" placeholder="Paste a YouTube link"> <button id="load">Play</button><p id="lmsg" aria-live="polite"></p></div><div class="card"><h3>Built-in training beat</h3><p>An original loop that plays while you move around the site.</p><button id="beat" aria-pressed="false">Play beat</button> <label>Speed <input id="bpm" type="range" min="70" max="160" value="110"></label></div></section><section id="p-sponsors" class="page"><h2>Our sponsors</h2><p>Want your website featured on VRFS Pro? Contact DLX VRFS.</p><div class="slots"><div>Sponsor spot open</div><div>Sponsor spot open</div><div>Sponsor spot open</div></div></section></main><div id="player" style="position:fixed;right:8px;bottom:8px;z-index:30"></div><footer>VRFS Pro by DLX VRFS. A fan-made guide.</footer><script>
+const $=i=>document.getElementById(i);
+const load=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}};
+const save=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
+const shots=[
+['Power shot',100,100,'Line up straight, take one step in and swing through the middle of the ball. Keep following through.','You have a clear sight of goal.','Swinging wildly and losing accuracy.'],
+['Curve / finesse',140,118,'Come in at an angle. Brush across the outer side with the inside of your foot so the ball bends back.','Aiming for the far corner.','Hitting it dead centre, which removes the spin.'],
+['Trivela',60,118,'Strike the inner side with the outside of your foot and sweep outward.','The angle for your inside foot is blocked.','Poking at it instead of brushing across.'],
+['Chip',100,172,'Get your foot under the ball and lift it with a short, upward flick.','The keeper has come off the line.','Swinging too hard and sending it over.'],
+['Knuckleball',100,108,'Hit just below centre with a firm, straight foot and stop the swing quickly to avoid spin.','Long range and free kicks.','Brushing the side, which adds spin.'],
+['Volley',100,82,'Watch the ball, meet it in the air slightly above centre and use a compact swing.','Crosses and bouncing balls.','Swinging early or leaning your contact under it.']];
+shots.forEach((s,i)=>{const b=document.createElement('button');b.textContent=s[0];b.onclick=()=>show(i);$('tabs').append(b)});
+function show(i){const s=shots[i];$('dot').setAttribute('cx',s[1]);$('dot').setAttribute('cy',s[2]);['name','how','when','bad'].forEach((k,j)=>$(k).textContent=s[[0,3,4,5][j]]);[...$('tabs').children].forEach((b,j)=>b.setAttribute('aria-pressed',i==j))}
+show(0);
+$('moves').innerHTML=[
+['Close control','Alternate feet with light taps and keep the ball within one step.'],
+['Body feint','Lean one way without touching the ball, then take it the other way.'],
+['Step-over','Circle one foot around the front of the ball, then push off with the other.'],
+['Drag back','Pull the ball toward you with your foot, turn and go.'],
+['La croqueta','Tap the ball from one foot to the other to slip past a tackle.'],
+['Elastico','Nudge the ball outward, then snap it inward with the same foot.'],
+['Stop and go','Slow down, wait for the defender to slow too, then burst past.'],
+['Ping-pongs','Bounce the ball quickly between your feet to disguise your exit.'],
+['Flick-up / rainbow flick','Trap the ball between your feet and lift it. For the rainbow, send it up and over the defender.']
+].map(m=>`<div><h3>${m[0]}</h3><p>${m[1]}</p></div>`).join('');
+const drills=[
+['Warm-up touches, 5 min','Tap between both feet. Then dribble the length of the pitch and back.'],
+['Weave and turn, 5 min','Weave through cones or markings, ending each run with a drag back.'],
+['Skill reps, 5 min','Do 10 step-overs, 10 croquetas and 10 elasticos, on both sides.'],
+['Target shooting, 10 min','Take 10 each of power and curve shots, then 5 chips and 5 knuckleballs. Write down how many score.'],
+['First touch and pass, 5 min','Pass off a wall or with a friend. Control with one touch, pass with the next.']];
+const day=new Date().toDateString();
+let st=load('vrfs',{});let maps=st.maps||[];let done=st.day==day?st.done||[]:[];
+const keep=()=>{save('vrfs',{day,done,maps});$('count').textContent=done.filter(Boolean).length+' of 5 drills done today'};
+drills.forEach((d,i)=>{const e=document.createElement('div');e.className='drill';e.innerHTML=`<label><input type="checkbox">${d[0]}</label><p>${d[1]}</p><input type="text" placeholder="Map for this drill" aria-label="Map for ${d[0]}">`;const [c,t]=e.querySelectorAll('input');c.checked=!!done[i];t.value=maps[i]||'';c.onchange=()=>{done[i]=c.checked;keep()};t.oninput=()=>{maps[i]=t.value;keep()};$('drills').append(e)});
+keep();
+$('reset').onclick=()=>{done=[];document.querySelectorAll('[type=checkbox]').forEach(c=>c.checked=false);keep()};
+$('vr').onclick=e=>e.target.setAttribute('aria-pressed',document.body.classList.toggle('vr'));
+
+const ids=[...document.querySelectorAll('.page')].map(e=>e.id.slice(2));
+function route(){const h=location.hash.slice(1),v=ids.includes(h)?h:'home';ids.forEach(i=>$('p-'+i).classList.toggle('on',i==v));document.querySelectorAll('nav a').forEach(a=>a.hash=='#'+v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));scrollTo(0,0)}
+addEventListener('hashchange',route);route();
+$('moves').querySelectorAll(':scope>div').forEach(d=>d.className='card');
+const qs=[['The keeper is far off the line. Best shot?','Chip',['Chip','Trivela','Volley']],['Which shot avoids spin?','Knuckleball',['Curve','Knuckleball','Trivela']],['A defender waits to tackle. What helps most?','Change of pace',['Run straight','Change of pace','Stop looking up']],['Where should a keeper parry?','Wide',['Centre','Wide','Back to the striker']],['Where does a through ball go?','Into space ahead',['To their feet','Into space ahead','Behind them']]];
+let n=0,score=0,answered=false;
+function ask(){const q=qs[n];answered=false;$('q').textContent=q[0];$('res').textContent='';$('opts').textContent='';q[2].forEach(o=>{const b=document.createElement('button');b.textContent=o;b.onclick=()=>{if(answered)return;answered=true;if(o==q[1])score++;$('res').textContent=(o==q[1]?'Correct.':'The answer is '+q[1]+'.')+' Score: '+score};$('opts').append(b)})}
+$('next').onclick=()=>{n=(n+1)%qs.length;if(!n)score=0;ask()};ask();
+let ac,timer,step=0;
+function tone(f,d,v,type){const o=ac.createOscillator(),g=ac.createGain(),t=ac.currentTime;o.type=type;o.frequency.setValueAtTime(f,t);if(f==150)o.frequency.exponentialRampToValueAtTime(45,t+d);g.gain.setValueAtTime(v,t);g.gain.exponentialRampToValueAtTime(.001,t+d);o.connect(g).connect(ac.destination);o.start(t);o.stop(t+d)}
+function tick(){if(step%4==0)tone(150,.25,.5,'sine');if(step%4==2)tone(6000,.04,.04,'square');if(step%2==0)tone([55,55,65,49][(step>>3)%4],.3,.18,'triangle');if(step%8==6)tone([440,523,392,330][(step>>3)%4],.35,.08,'sine');step++;timer=setTimeout(tick,30000/$('bpm').value)}
+$('beat').onclick=e=>{const b=e.target;if(timer){clearTimeout(timer);timer=0}else{ac=ac||new AudioContext();ac.resume();tick()}b.setAttribute('aria-pressed',!!timer);b.textContent=timer?'Stop beat':'Play beat'};
+
+
+$('load').onclick=()=>{const m=$('link').value.match(/(?:youtu\.be\/|v=|shorts\/|live\/)([\w-]{11})/);
+if(!m)return $('lmsg').textContent='That doesn’t look like a YouTube video link.';
+$('lmsg').textContent='';const p=$('player');p.innerHTML='<button>Close video</button><br><iframe width="300" height="200" allow="autoplay; encrypted-media" allowfullscreen title="YouTube video" style="border:0"></iframe>';
+p.querySelector('iframe').src='https://www.youtube.com/embed/'+m[1]+'?autoplay=1';p.querySelector('button').onclick=()=>p.textContent=''};
+
+const cv=$('pitch'),cx=cv.getContext('2d');let ball={x:300,y:360,r:18},kx=300,goals=0,shots2=0,flying=false,clock=0;
+function draw(){cx.fillStyle='#0f5a32';cx.fillRect(0,0,600,400);cx.fillStyle='#0c4a29';for(let y=0;y<400;y+=80)cx.fillRect(0,y,600,40);
+cx.strokeStyle='#fff';cx.lineWidth=6;cx.strokeRect(100,40,400,150);cx.lineWidth=1;cx.globalAlpha=.3;for(let x=120;x<500;x+=20){cx.beginPath();cx.moveTo(x,40);cx.lineTo(x,190);cx.stroke()}cx.globalAlpha=1;
+cx.fillStyle='#c8ff3d';cx.fillRect(kx-30,110,60,80);cx.beginPath();cx.arc(kx,92,18,0,7);cx.fill();
+cx.fillStyle='#fff';cx.beginPath();cx.arc(ball.x,ball.y,ball.r,0,7);cx.fill()}
+function idle(){clock+=.03;if(!flying&&$('p-game').classList.contains('on')){kx=300+Math.sin(clock)*140;draw()}requestAnimationFrame(idle)}
+cv.onpointerdown=e=>{if(flying)return;const r=cv.getBoundingClientRect(),tx=(e.clientX-r.left)*600/r.width,ty=(e.clientY-r.top)*400/r.height;if(ty>220)return;flying=true;
+const bend=+$('bend').value*1.6,from=kx,to=Math.max(130,Math.min(470,tx+(Math.random()-.5)*60+bend*.5));let p=0;
+(function fly(){p=Math.min(1,p+.035);ball={x:300+(tx-300)*p+Math.sin(p*Math.PI)*bend,y:360+(ty-360)*p,r:18-8*p};kx=from+(to-from)*p;draw();if(p<1)return requestAnimationFrame(fly);
+shots2++;const inside=tx>108&&tx<492&&ty>48&&ty<190,saved=Math.abs(tx-kx)<50&&ty>70;if(inside&&!saved)goals++;
+$('gscore').textContent=(!inside?'Wide!':saved?'Saved!':'GOAL!')+' Goals: '+goals+' from '+shots2+' shots';setTimeout(()=>{ball={x:300,y:360,r:18};flying=false},900)})()};
+draw();idle();
+function streak(){let d=load('vrfsdays',[]);const t=new Date().toDateString();if(done.filter(Boolean).length==5&&!d.includes(t)){d.push(t);save('vrfsdays',d)}$('streak').textContent='Full practice days completed: '+d.length}
+$('drills').addEventListener('change',streak);streak();
+</script></body></html>
